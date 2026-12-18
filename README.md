@@ -129,6 +129,9 @@ This project is licensed under the GNU General Public License v3.0. See
 ## Contributors:
 Aiden Lambert (Developer)
 Deepa Phanish (Advisor)
+
+## Publications
+* Phanish, D. (2026) “Architecting Multi-Petabyte Data Migration in a Live HPC Environment: From Strategy to Execution”. *SIGHPC Systems Professionals Workshop at SC26 (HPCSYSPROS26)*, Zenodo. Available at: [https://doi.org/10.5281/zenodo.25390858](https://doi.org/10.5281/zenodo.25390858).
  
 ## Acknowledgement
 PACE, Georgia Institute of Technology
